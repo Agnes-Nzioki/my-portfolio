@@ -1,0 +1,131 @@
+.projects{
+  padding-top:3rem;
+  padding-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-cards{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  /* justify-content: space-around; */
+  padding: 3rem;
+}
+
+.project-card{
+  height:90%;
+  width: 25%;
+  /* background-color: rgb(5, 55, 99); */
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  padding-bottom: 2rem;
+  border-color:lightgray;
+  border-style: solid;
+  border-width: 0.1rem;
+}
+
+.project-card:hover{
+  transform: translateY(-0.3rem) scale(1.003);
+  box-shadow: 0 1.5rem 2rem rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.pcard-img-container{
+  height: 50%;
+  width: 100%;
+  object-fit: cover;
+  position: relative;
+}
+
+.site-link-container{
+  background-color: rgba(240, 248, 255, 0.664);
+  color: black;
+  padding: 1rem;
+  border-radius: 1rem;
+  position: absolute;
+  bottom: 30%;
+  right: 50%;
+  opacity: 0;
+}
+
+
+
+.site-link-container:hover{
+  opacity: 1;
+}
+
+.card-image{
+  padding: 0;
+  object-fit: contain;
+  height: 90%;
+  width: 100%;
+  border-top-left-radius: 0.7rem;
+  border-top-right-radius:0.7rem ;
+  transition: all 0.3s ease;
+}
+
+.card-image:hover{
+  transform: translateY(-0.3rem) scale(1.09);
+  box-shadow: 0 1.5rem 2rem rgba(0,0,0,0.2);
+}
+
+.pcard-text-container{
+  padding-left: 1.3rem;
+  padding-right: 1.3rem;
+}
+
+/* ------------------------------------------------------ */
+/* 📱 TABLETS (max-width: 900px) */
+/* ------------------------------------------------------ */
+@media (max-width: 900px) {
+  .project-cards {
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+  }
+
+  .project-card {
+    width: 45%;
+    height: auto;
+  }
+
+  .pcard-img-container {
+    height: 40%;
+  }
+
+  .pcard-text-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* ------------------------------------------------------ */
+/* 📱 MOBILE (max-width: 600px) */
+/* ------------------------------------------------------ */
+@media (max-width: 600px) {
+  .project-cards {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .project-card {
+    width: 95%;
+    height: auto;
+  }
+
+  .pcard-img-container {
+    height: auto;
+  }
+
+  .pcard-text-container {
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
+  }
+}

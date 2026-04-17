@@ -1,0 +1,126 @@
+.navbar{
+  height: 50px;
+  background-color: #ffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  vertical-align: middle;
+  
+  position: fixed;
+  top: 0;
+  left: 0;
+  right:0;
+  z-index: 100;
+}
+
+.nav-left{
+  width: 300px;
+  padding-left: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  vertical-align: middle;
+}
+.nav-left button{
+  background-color:transparent;
+  font-size: 18px;
+  font-family: "Figtree", sans-serif;
+  font-style: normal;
+  border: none;
+  padding: 5px 10px 5px 10px;
+  border-radius: 5px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2.5rem;
+  background: transparent;
+  right: 4rem;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-right{
+  flex: 1;
+  display: flex;
+  justify-content: end;
+  gap:10px;
+  padding-right:40px ;
+
+}
+
+.nav-right button{
+  background-color: transparent;
+  font-size: 16px;
+  font-family: "Figtree", sans-serif;
+  font-style: normal;
+  border: none;
+  padding: 5px 10px 5px 10px;
+  border-radius: 5px;
+}
+
+.nav-right button:hover{
+  cursor: pointer;
+  background-color: aliceblue;
+}
+
+
+
+/* ------------------------------------------------------ */
+/* 📱 TABLETS (max-width: 900px) */
+/* ------------------------------------------------------ */
+@media (max-width: 900px) {
+  .nav-left {
+    width: 200px;
+    padding-left: 20px;
+  }
+
+  .nav-left button {
+    font-size: 16px;
+    padding: 4px 8px;
+  }
+
+  .nav-right {
+    gap: 8px;
+    padding-right: 20px;
+  }
+
+  .nav-right button {
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .hamburger {
+    display: block; /* show hamburger */
+    margin-left: auto;
+  }
+
+  .nav-left{
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    width: 100%;
+    display: none; /* hidden by default */
+    gap: 0;
+    background-color: #fff;
+    padding: 0.5rem 0;
+  }
+
+  .nav-right button {
+    width: 100%;
+    text-align: left;
+    padding: 0.8rem 1rem;
+    border-top: 1px solid #eee;
+  }
+
+  .nav-right.active {
+    display: flex; /* show menu when active */
+  }
+}

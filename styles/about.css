@@ -1,0 +1,124 @@
+.about{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+}
+.about-content{
+  display: flex;
+  flex-direction: row;
+  height: 35rem;
+  margin-bottom: 2rem;
+  align-content: center;
+  justify-items: center;
+}
+
+
+.about-content-left{
+  width: 50%;
+  /* background-color: lightblue; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.about-info{
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  font-size: 1.3rem;
+  /* border: 5px solid pink; */
+  width: 70%;
+  padding: 1rem;
+  margin-left: 3rem;
+}
+.about-content-right{
+  /* background-color: lightpink; */
+  flex: 1;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.about-image-container{
+  width: 80%;
+  height:80%;
+  background-color: blue;
+  border-radius: 1rem;
+  transform: rotate(3deg);
+}
+
+.about-image{
+  /* background-color: rgb(52, 17, 207); */
+  padding:0;
+  object-fit: cover;
+  height:100%;
+  width:100%;  
+  border-radius: 1rem; 
+  transform: rotate(-3deg);
+}
+
+/* ------------------------------------------------------ */
+/* 📱 TABLETS (max-width: 900px) */
+/* ------------------------------------------------------ */
+@media (max-width: 900px) {
+  .about-content {
+    flex-direction: column;
+    height: auto;
+    gap: 2rem;
+  }
+
+  .about-content-left, .about-content-right {
+    width: 90%;
+  }
+
+  .about-info {
+    width: 100%;
+    margin-left: 0;
+    font-size: 1.2rem;
+  }
+
+  .about-image-container {
+    width: 90%;
+    height: auto;
+  }
+
+  .about-image {
+    height: auto;
+  }
+}
+
+/* ------------------------------------------------------ */
+/* 📱 MOBILE (max-width: 600px) */
+/* ------------------------------------------------------ */
+@media (max-width: 600px) {
+  .about-content {
+    flex-direction: column;
+    height: auto;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-content-left, .about-content-right {
+    width: 100%;
+  }
+
+  .about-info {
+    width: 95%;
+    font-size: 1.1rem;
+    padding: 0.8rem;
+  }
+
+  .about-image-container {
+    width: 95%;
+    height: auto;
+  }
+
+  .about-image {
+    height: auto;
+  }
+}

@@ -1,0 +1,114 @@
+.home{
+  background-color: aliceblue;
+  font-family: "Figtree", sans-serif;
+  margin-top: 3.5rem;
+  display:grid;
+  grid-template-columns: auto;
+  gap: 1.8rem;
+  justify-items: center;
+  align-content: center;
+  padding: 2.8rem;
+}
+
+.home-salutation button{
+  padding: 0.6rem 1.5rem 0.8px 1.6rem;
+  border-radius: 2rem;
+  border: none;
+  color: rgb(90, 89, 89);
+}
+
+.hero-name, .hero-title, .hero-words{
+  font-family: "League Spartan", sans-serif;
+  font-size: 1.5rem;
+}
+
+.hero-name span{
+  color: rgb(108, 108, 227);
+}
+
+
+.hero-cta-btns{
+  display: flex;
+  flex-direction: row;
+  gap: 1.3rem;
+}
+
+.hero-cta-btns button{
+  padding:1rem;
+  font-size: 1.2rem;
+  font-family:"league spartan" sans-serif ;
+  font-weight: 400;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.hero-cta-btns button:first-child{
+  background-color: black;
+  color: white;
+}
+
+.arrow button{
+  border: none;
+  content: \2193;
+}
+
+
+/* ------------------------------------------------------ */
+/* 📱 TABLETS (max-width: 900px) */
+/* ------------------------------------------------------ */
+@media (max-width: 900px) {
+  .home {
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .hero-name, .hero-title, .hero-words {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .hero-cta-btns {
+    gap: 1rem;
+  }
+
+  .hero-cta-btns button {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+}
+
+/* ------------------------------------------------------ */
+/* 📱 MOBILE (max-width: 600px) */
+/* ------------------------------------------------------ */
+@media (max-width: 600px) {
+  .home {
+    padding: 1.5rem 1rem;
+    gap: 1rem;
+  }
+
+  .hero-name, .hero-title, .hero-words {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .hero-cta-btns {
+    flex-direction: column; /* buttons stack vertically */
+    width: 100%;
+    gap: 0.8rem;
+  }
+
+  .hero-cta-btns button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+
+  .home-salutation button {
+    font-size: 1rem;
+    padding: 0.5rem 1.2rem;
+  }
+
+  .arrow button {
+    font-size: 1.5rem;
+  }
+}

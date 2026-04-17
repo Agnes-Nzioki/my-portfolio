@@ -1,0 +1,94 @@
+
+.skills {
+  background-color: aliceblue;
+  display: grid;
+  place-items: center; 
+  padding: clamp(1rem, 4%, 2.5rem);
+  height: 100vh;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: 48vh 48vh 48vh;
+  column-gap: 2rem;
+  row-gap: 2rem;
+  place-items:centre;
+}
+
+.card{
+  height: 16rem;
+  background-color:#ffff;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  justify-content: center;
+  padding-left: 1.2rem;
+  border-radius: 1rem;
+ 
+}
+
+.card:hover{
+  transform: translateY(-0.3rem) scale(1.00);
+  box-shadow: 0 1rem 1.3rem rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.skills-card-img{
+  background-color: rgb(211, 214, 224);
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 0.2rem;
+  padding: 0.2rem;
+}
+
+/* ------------------------------------------------------ */
+/* 📱 TABLETS (max-width: 900px) */
+/* 2 columns for better spacing */
+/* ------------------------------------------------------ */
+@media (max-width: 900px) {
+
+  .skills {
+    height: auto;
+    padding: 2rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    column-gap: 1.5rem;
+    row-gap: 1.5rem;
+  }
+
+  .card {
+    height: 15rem;
+    padding-left: 1rem;
+  }
+}
+
+
+/* ------------------------------------------------------ */
+/* 📱 MOBILE (max-width: 600px) */
+/* 1 column — full width & no scrolling */
+/* ------------------------------------------------------ */
+@media (max-width: 600px) {
+
+  .skills {
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    width: 100%;
+    row-gap: 1.5rem;
+  }
+
+  .card {
+    height: auto;
+    padding: 1.2rem;
+  }
+
+  .skills-card-img {
+    height: 2rem;
+    width: 2rem;
+  }
+}
